@@ -1,12 +1,12 @@
 [
   {
-    "title": "My Space Invaders Game!!!",
-    "subtitle": "Finally I created one of my favorite games",
+    "title": "The Space Invaders Game!!!",
+    "subtitle": "Finally, I created one of my favorite games - squids, crabs and octopi using Svelte",
     "url": "  https://space-invaders-zeta-ten.vercel.app/",
     "month": 11,
     "year": 2026,
     "description": "Classic Space Invaders Game.",
-    "keywords": "Arcade Game",
+    "keywords": "Video Game",
     "tags": "Video Game, Time Waster",
     "wip": "",
     "award": "",
@@ -18,8 +18,8 @@
   },
   {
     "title": "My Home Lab of the Future",
-    "subtitle": "For web development and to experiment with cybersecurity safely",
-    "url": "https://fiery-cube.vercel.app",
+    "subtitle": "For web development and to experiment with cybersecurity and hacking safely",
+    "url": "https://indest-labs-blog-snowy.vercel.app/dream-homelab",
     "month": 10,
     "year": 2026,
     "description": "A wish list for Santa.",
