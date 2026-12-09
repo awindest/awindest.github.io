@@ -7,6 +7,7 @@ TIMESTAMP := $(shell date +%Y-%m-%d_%H:%M:%S)
 MSG ?= Auto-publish: $(shell date +%Y-%m-%d_%H:%M:%S)
 
 # Main automation target
+# Invoke with 'make publish'
 publish: build git-push
 
 # 1. Build step (replace 'echo' with your actual build commands)
