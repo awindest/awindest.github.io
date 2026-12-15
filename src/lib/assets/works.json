@@ -1,6 +1,6 @@
 [
 	{
-		"title": "Curved Spacetime",
+		"title": "Curved Spacetime 👾🪐",
 		"subtitle": "An animated and interactive simulation of general relativity",
 		"url": "https://curved-spacetime.vercel.app",
 		"month": 12,
@@ -17,7 +17,7 @@
 		"type": "threed"
 	},
 	{
-		"title": "Data Governancing",
+		"title": "Data Governancing 🗳️",
 		"subtitle": "An outline of how to do data governance including AI governance",
 		"url": "https://indest-labs-blog-snowy.vercel.app/data-governancing",
 		"month": 12,
@@ -32,6 +32,23 @@
 		"publish": false,
 		"imgUrl": "/imgs/data-governance.webp",
 		"type": "stories"
+	},
+	{
+		"title": "Space Invaders Arcade Machine 🕹️",
+		"subtitle": "Squids, crabs and octopi arcade style using Threlte",
+		"url": "  https://space-invaders-arcade-nine.vercel.app/",
+		"month": 1,
+		"year": 2027,
+		"description": "Classic Space Invaders Game Arcade-style.",
+		"keywords": "Video Game",
+		"tags": "Video Game, Time Waster",
+		"wip": "",
+		"award": "",
+		"award2": "",
+		"award3": "",
+		"publish": true,
+		"imgUrl": "/imgs/space-invaders-arcade.webp",
+		"type": "miscellanea"
 	},
 	{
 		"title": "The Space Invaders Game!!!",
@@ -51,7 +68,7 @@
 		"type": "miscellanea"
 	},
 	{
-		"title": "My Home Lab of the Future",
+		"title": "My Home Lab of the Future ⚗️",
 		"subtitle": "For web development and to experiment with cybersecurity and hacking safely",
 		"url": "https://indest-labs-blog-snowy.vercel.app/dream-homelab",
 		"month": 10,
